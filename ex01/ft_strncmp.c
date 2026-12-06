@@ -6,13 +6,13 @@
 /*   By: yserbetc <yserbetc@student.42istanbul.c    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 23:30:08 by yserbetc          #+#    #+#             */
-/*   Updated: 2026/12/05 23:31:05 by yserbetc         ###   ########.fr       */
+/*   Updated: 2026/12/06 22:48:00 by yserbetc         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 int	ft_strncmp(char *s1, char *s2, unsigned int n)
 {
-	int	i;
+	unsigned int	i;
 
 	i = 0;
 	if (i == n)

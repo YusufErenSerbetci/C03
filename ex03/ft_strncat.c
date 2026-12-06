@@ -6,14 +6,14 @@
 /*   By: yserbetc <yserbetc@student.42istanbul.c    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/05 23:39:31 by yserbetc          #+#    #+#             */
-/*   Updated: 2026/12/05 23:40:51 by yserbetc         ###   ########.fr       */
+/*   Updated: 2026/12/06 22:48:23 by yserbetc         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 char	*ft_strncat(char *dest, char *src, unsigned int nb)
 {
-	int	i;
-	int	j;
+	unsigned int	i;
+	unsigned int	j;
 
 	i = 0;
 	while (dest[i] != '\0')
